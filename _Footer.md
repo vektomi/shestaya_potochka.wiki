@@ -1,0 +1,1 @@
+![alt](https://sun9-7.vkuserphoto.ru/s/v1/ig2/OyMpYKcUOpTEU2AgFZwGddHqh9FeRJWyw9elZuSv8ol55JcTe6zVC6BnuuTewUsTb4kHplWpkY2Sly9KIeYojXvt.jpg?quality=95&as=32x18,48x27,72x40,108x61,160x90,240x135,360x202,480x270,540x304,640x360,720x405,1080x607,1280x720,1440x810,2048x1152&from=bu&u=3jRr5mHM64ZerCElLX7_FPs-TRhGovyVoq0ZxoAbKn8&cs=2048x0)
